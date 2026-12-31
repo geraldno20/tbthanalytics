@@ -1,39 +1,11 @@
 {
-  "fetched_at": "2026-12-30 07:37",
+  "fetched_at": "2026-12-31 07:42",
   "videos": [
-    {
-      "video_id": "Xla_oMrLOEM",
-      "title": "\u521d\u4ee3 Pok\u00e9mon \u5361\uff0c\u4e09\u500b\u7248\u672c\u6709\u54a9\u5206\u5225\uff1f\uff5c1st Edition vs Shadowless vs Unlimited #Shorts",
-      "published_at": "2026-12-29T06:31:20Z",
-      "total_views": 17,
-      "likes": 1,
-      "comments": 0,
-      "duration_sec": 25,
-      "thumbnail": "https://i.ytimg.com/vi/Xla_oMrLOEM/mqdefault.jpg",
-      "privacy_status": "public",
-      "is_short": true,
-      "views_24h": 0,
-      "views_72h": null,
-      "views_1wk": null,
-      "views_2wk": null,
-      "views_1mo": null,
-      "views_3mo": null,
-      "views_lifetime": 0,
-      "avg_view_duration_pct": 0,
-      "avg_view_time_sec": 0,
-      "new_subscribers": 0,
-      "avd_over_time": {
-        "24h": 0,
-        "lifetime": 0
-      },
-      "last_24h_views": 0,
-      "ad_views": 0
-    },
     {
       "video_id": "5r8_PkubF_U",
       "title": "\u505a\u5497 TBTH\uff0c\u653e\u4f4e\u5497\u5572\u54a9\uff1f\u4eca\u6b21\u8f2a\u5230 Gerald \u7b54\uff01\uff5c\u90a3\u4e9b\u5e74 Nonsense\u30fb\u5e74\u7d42\u554f\u7b54",
-      "published_at": "2026-12-27T03:34:52Z",
-      "total_views": 76,
+      "published_at": "2026-12-29T14:00:11Z",
+      "total_views": 122,
       "likes": 6,
       "comments": 1,
       "duration_sec": 926,
@@ -59,10 +31,39 @@
       "ad_views": 0
     },
     {
+      "video_id": "Xla_oMrLOEM",
+      "title": "\u521d\u4ee3 Pok\u00e9mon \u5361\uff0c\u4e09\u500b\u7248\u672c\u6709\u54a9\u5206\u5225\uff1f\uff5c1st Edition vs Shadowless vs Unlimited #Shorts",
+      "published_at": "2026-12-29T06:31:20Z",
+      "total_views": 18,
+      "likes": 1,
+      "comments": 0,
+      "duration_sec": 25,
+      "thumbnail": "https://i.ytimg.com/vi/Xla_oMrLOEM/mqdefault.jpg",
+      "privacy_status": "public",
+      "is_short": true,
+      "views_24h": 0,
+      "views_72h": 0,
+      "views_1wk": null,
+      "views_2wk": null,
+      "views_1mo": null,
+      "views_3mo": null,
+      "views_lifetime": 0,
+      "avg_view_duration_pct": 0,
+      "avg_view_time_sec": 0,
+      "new_subscribers": 0,
+      "avd_over_time": {
+        "24h": 0,
+        "72h": 0,
+        "lifetime": 0
+      },
+      "last_24h_views": 0,
+      "ad_views": 0
+    },
+    {
       "video_id": "FApF5jZ8nnU",
       "title": "\u3010\u540c\u73ed\u540c\u5b78 S9 EP19\u30112026 \u5e74\u7d42\u6210\u7e3e\u8868\uff5c\u898b\u5f97\u4eba\u55ce\uff1f\u5f9e\u4e00\u6642\u885d\u52d5\u5230 4,000 \u5c0f\u6642",
       "published_at": "2026-12-22T14:00:10Z",
-      "total_views": 186,
+      "total_views": 189,
       "likes": 10,
       "comments": 0,
       "duration_sec": 712,
@@ -71,28 +72,28 @@
       "is_short": true,
       "views_24h": 137,
       "views_72h": 144,
-      "views_1wk": 171,
+      "views_1wk": 182,
       "views_2wk": null,
       "views_1mo": null,
       "views_3mo": null,
-      "views_lifetime": 171,
-      "avg_view_duration_pct": 34.6,
-      "avg_view_time_sec": 245.5,
+      "views_lifetime": 182,
+      "avg_view_duration_pct": 35.8,
+      "avg_view_time_sec": 254.0,
       "new_subscribers": 0,
       "avd_over_time": {
         "24h": 39.7,
         "72h": 37.8,
-        "1wk": 34.6,
-        "lifetime": 34.6
+        "1wk": 35.8,
+        "lifetime": 35.8
       },
-      "last_24h_views": 7,
+      "last_24h_views": 11,
       "ad_views": 0
     },
     {
       "video_id": "tZ7o_yMABe4",
       "title": "\u4f60\u5c0d\u4e16\u754c\u4ef2\u6709\u5e7e\u591a\u597d\u5947\uff1f\uff5c\u540c\u73ed\u540c\u5b78 Season 10 \u9810\u544a Trailer",
       "published_at": "2026-12-21T06:00:21Z",
-      "total_views": 180,
+      "total_views": 187,
       "likes": 2,
       "comments": 0,
       "duration_sec": 52,
@@ -105,17 +106,17 @@
       "views_2wk": null,
       "views_1mo": null,
       "views_3mo": null,
-      "views_lifetime": 159,
-      "avg_view_duration_pct": 69.1,
-      "avg_view_time_sec": 35.4,
+      "views_lifetime": 168,
+      "avg_view_duration_pct": 68.6,
+      "avg_view_time_sec": 35.2,
       "new_subscribers": 0,
       "avd_over_time": {
         "24h": 70.0,
         "72h": 66.8,
         "1wk": 69.1,
-        "lifetime": 69.1
+        "lifetime": 68.6
       },
-      "last_24h_views": 14,
+      "last_24h_views": 9,
       "ad_views": 0
     },
     {
@@ -126,7 +127,7 @@
       "likes": 5,
       "comments": 0,
       "duration_sec": 3729,
-      "thumbnail": "https://i9.ytimg.com/vi/KS3xLe-r9-U/mqdefault.jpg?sqp=CKTo0tkG&rs=AOn4CLBjrSZgwmbdOEUW-dELtLktbymQGA",
+      "thumbnail": "https://i9.ytimg.com/vi/KS3xLe-r9-U/mqdefault.jpg?sqp=CNCN2NkG&rs=AOn4CLAwJWCJnlOnUFbHZZTmS0yLHIr9gQ",
       "privacy_status": "private",
       "is_short": false,
       "views_24h": 8,
@@ -212,7 +213,7 @@
       "video_id": "rvQ_2tP2ZOs",
       "title": "\u300a\u9020\u661f\u300b\u88ab\u6dd8\u6c70\uff0c\u53cd\u800c\u591a\u5497\u5de5\u4f5c\uff1f\uff5c\u7531\u6435 Office \u5de5\u5230\u98df\u54c1\u79d1\u5b78 KOL\uff5c\u7f85\u632f\u5cf0 Vincent Law\uff08\u4e0b\uff09\uff5c\u540c\u73ed\u540c\u5b78 S9 EP18",
       "published_at": "2026-12-16T23:00:00Z",
-      "total_views": 179,
+      "total_views": 181,
       "likes": 2,
       "comments": 0,
       "duration_sec": 1283,
@@ -222,21 +223,21 @@
       "views_24h": 88,
       "views_72h": 107,
       "views_1wk": 149,
-      "views_2wk": 170,
-      "avg_view_duration_pct": 18.5,
-      "avg_view_time_sec": 237.1,
+      "views_2wk": 174,
+      "avg_view_duration_pct": 19.0,
+      "avg_view_time_sec": 242.8,
       "new_subscribers": 0,
       "views_1mo": null,
       "views_3mo": null,
-      "views_lifetime": 170,
+      "views_lifetime": 174,
       "avd_over_time": {
         "24h": 17.8,
         "72h": 19.1,
         "1wk": 18.0,
-        "2wk": 18.5,
-        "lifetime": 18.5
+        "2wk": 19.0,
+        "lifetime": 19.0
       },
-      "last_24h_views": 2,
+      "last_24h_views": 4,
       "ad_views": 0
     },
     {
@@ -247,7 +248,7 @@
       "likes": 0,
       "comments": 0,
       "duration_sec": 1156,
-      "thumbnail": "https://i9.ytimg.com/vi/f5fJCFp0kP0/mqdefault.jpg?sqp=CKTo0tkG&rs=AOn4CLBJ9fFXUin7Hp4CMMadgODKe46F5w",
+      "thumbnail": "https://i9.ytimg.com/vi/f5fJCFp0kP0/mqdefault.jpg?sqp=CNCN2NkG&rs=AOn4CLBQ4dH7LcJQbBzeRYcMXR85l9Hcuw",
       "privacy_status": "private",
       "is_short": true,
       "views_24h": 0,
@@ -274,7 +275,7 @@
       "video_id": "mzW6sBx5_QM",
       "title": "\u6574\u96ea\u7cd5\uff0c\u539f\u4f86\u8981\u8a08\u6578\uff1f\uff5cCornell \u98df\u54c1\u79d1\u5b78\u8b80\u5572\u54a9\uff1f\uff5c\u7f85\u632f\u5cf0 Vincent Law\uff08\u4e0a\uff09\uff5c\u540c\u73ed\u540c\u5b78 S9 EP17",
       "published_at": "2026-12-15T14:00:09Z",
-      "total_views": 190,
+      "total_views": 192,
       "likes": 4,
       "comments": 1,
       "duration_sec": 1150,
@@ -284,21 +285,21 @@
       "views_24h": 143,
       "views_72h": 149,
       "views_1wk": 170,
-      "views_2wk": 183,
-      "avg_view_duration_pct": 31.1,
-      "avg_view_time_sec": 356.6,
+      "views_2wk": 185,
+      "avg_view_duration_pct": 30.7,
+      "avg_view_time_sec": 352.8,
       "new_subscribers": 0,
       "views_1mo": null,
       "views_3mo": null,
-      "views_lifetime": 183,
+      "views_lifetime": 185,
       "avd_over_time": {
         "24h": 29.0,
         "72h": 30.1,
         "1wk": 30.7,
-        "2wk": 31.1,
-        "lifetime": 31.1
+        "2wk": 30.7,
+        "lifetime": 30.7
       },
-      "last_24h_views": 0,
+      "last_24h_views": 2,
       "ad_views": 0
     },
     {
@@ -340,7 +341,7 @@
       "likes": 0,
       "comments": 0,
       "duration_sec": 1125,
-      "thumbnail": "https://i9.ytimg.com/vi/irNnMZb9BBM/mqdefault.jpg?sqp=CKTo0tkG&rs=AOn4CLAZTuJ468gvKGFJwehjObbj7qaiGQ",
+      "thumbnail": "https://i9.ytimg.com/vi/irNnMZb9BBM/mqdefault.jpg?sqp=CNCN2NkG&rs=AOn4CLAz1s99oaibyR3fnrfc_qFNefJ2ag",
       "privacy_status": "private",
       "is_short": true,
       "views_24h": 0,
@@ -371,7 +372,7 @@
       "likes": 0,
       "comments": 0,
       "duration_sec": 629,
-      "thumbnail": "https://i9.ytimg.com/vi/udeZsDv7Q5Q/mqdefault.jpg?sqp=CKTo0tkG&rs=AOn4CLAb8Kce_vxA4K3gYtAi75G9ADrv0Q",
+      "thumbnail": "https://i9.ytimg.com/vi/udeZsDv7Q5Q/mqdefault.jpg?sqp=CNCN2NkG&rs=AOn4CLCgnm_u5dFCBLKEyk3n5OAcBiRZww",
       "privacy_status": "private",
       "is_short": true,
       "views_24h": 0,
@@ -402,7 +403,7 @@
       "likes": 0,
       "comments": 0,
       "duration_sec": 643,
-      "thumbnail": "https://i9.ytimg.com/vi/Rm_ZOTNyWlM/mqdefault.jpg?sqp=CKTo0tkG&rs=AOn4CLCA92VVtNK1yfma8Vinvyx3ZB2cIw",
+      "thumbnail": "https://i9.ytimg.com/vi/Rm_ZOTNyWlM/mqdefault.jpg?sqp=CNCN2NkG&rs=AOn4CLDUWeqalTp1Fso050dZOAatX7Pq5Q",
       "privacy_status": "private",
       "is_short": true,
       "views_24h": 0,
@@ -460,7 +461,7 @@
       "video_id": "TNn5PIp5Ohc",
       "title": "\u4e00\u500b\u5973\u4ed4\u7368\u904a\u5409\u723e\u5409\u65af\uff01\u65c5\u9014\u8207\u611f\u60c5\u4e2d\u7684\u91cd\u65b0\u8a8d\u8b58\uff5c\u6b50\u4f9d\u8afe Flavia Au\uff5c\u540c\u73ed\u540c\u5b78 S9 EP16",
       "published_at": "2026-12-09T23:00:27Z",
-      "total_views": 459,
+      "total_views": 460,
       "likes": 7,
       "comments": 0,
       "duration_sec": 983,
@@ -476,22 +477,22 @@
       "new_subscribers": 1,
       "views_1mo": null,
       "views_3mo": null,
-      "views_lifetime": 455,
+      "views_lifetime": 457,
       "avd_over_time": {
         "24h": 36.5,
         "72h": 34.0,
         "1wk": 31.1,
         "2wk": 31.2,
-        "lifetime": 31.1
+        "lifetime": 30.9
       },
-      "last_24h_views": 0,
+      "last_24h_views": 2,
       "ad_views": 0
     },
     {
       "video_id": "JRcC27Ly3Ug",
       "title": "\u8056\u4fdd\u7f85\u5165\u5b78\u9762\u8a66\u7adf\u7136\u8981\u7747\u6232\uff1f\u7121\u5b57\u5e55\u67ef\u5fb7\u8389\u590f\u840d\u96fb\u5f71\u8003\u8d77\u6b50\u4f9d\u8afe Flavia Au\uff5c\u540c\u73ed\u540c\u5b78 S9 EP15",
       "published_at": "2026-12-08T14:00:09Z",
-      "total_views": 1058,
+      "total_views": 1059,
       "likes": 11,
       "comments": 0,
       "duration_sec": 1298,
@@ -507,7 +508,7 @@
       "new_subscribers": 3,
       "views_1mo": null,
       "views_3mo": null,
-      "views_lifetime": 1053,
+      "views_lifetime": 1058,
       "avd_over_time": {
         "24h": 24.8,
         "72h": 24.8,
@@ -515,7 +516,7 @@
         "2wk": 24.1,
         "lifetime": 24.0
       },
-      "last_24h_views": 2,
+      "last_24h_views": 5,
       "ad_views": 0
     },
     {
@@ -538,15 +539,15 @@
       "new_subscribers": 0,
       "views_1mo": null,
       "views_3mo": null,
-      "views_lifetime": 189,
+      "views_lifetime": 194,
       "avd_over_time": {
         "24h": 26.7,
         "72h": 25.2,
         "1wk": 26.8,
         "2wk": 27.0,
-        "lifetime": 27.7
+        "lifetime": 27.0
       },
-      "last_24h_views": 1,
+      "last_24h_views": 5,
       "ad_views": 0
     },
     {
@@ -567,24 +568,25 @@
       "avg_view_duration_pct": 39.2,
       "avg_view_time_sec": 236.5,
       "new_subscribers": 0,
-      "views_1mo": null,
+      "views_1mo": 281,
       "views_3mo": null,
-      "views_lifetime": 280,
+      "views_lifetime": 281,
       "avd_over_time": {
         "24h": 39.5,
         "72h": 40.9,
         "1wk": 37.4,
         "2wk": 39.2,
-        "lifetime": 39.2
+        "1mo": 39.4,
+        "lifetime": 39.4
       },
-      "last_24h_views": 0,
+      "last_24h_views": 1,
       "ad_views": 0
     },
     {
       "video_id": "qQXuFLWDZRE",
       "title": "\u5b78\u6821\u5187\u63c0\u6211\uff0c\u5c31\u81ea\u5df1\u51fa\u53bb\u95d6\uff1f\uff5c\u8521\u980c\u601d Jocelyn Choi (\u4e0a\u96c6)\uff5cTBTH \u540c\u73ed\u540c\u5b78 S9 EP13",
       "published_at": "2026-12-01T14:43:54Z",
-      "total_views": 426,
+      "total_views": 427,
       "likes": 4,
       "comments": 0,
       "duration_sec": 1197,
@@ -598,18 +600,18 @@
       "avg_view_duration_pct": 28.9,
       "avg_view_time_sec": 345.1,
       "new_subscribers": 1,
-      "views_1mo": 421,
+      "views_1mo": 425,
       "views_3mo": null,
-      "views_lifetime": 421,
+      "views_lifetime": 425,
       "avd_over_time": {
         "24h": 26.5,
         "72h": 26.6,
         "1wk": 26.2,
         "2wk": 28.9,
-        "1mo": 28.6,
-        "lifetime": 28.6
+        "1mo": 28.3,
+        "lifetime": 28.3
       },
-      "last_24h_views": 2,
+      "last_24h_views": 4,
       "ad_views": 0
     },
     {
@@ -641,14 +643,14 @@
         "1mo": 42.1,
         "lifetime": 41.9
       },
-      "last_24h_views": 1,
+      "last_24h_views": 0,
       "ad_views": 0
     },
     {
       "video_id": "QTdmYPO1gfI",
       "title": "\u7f8e\u52de\u5ba4\u6253\u908a\u7210\uff1f\uff01\u4e00\u6bb5\u6821\u5712\u56de\u61b6\uff0c\u647a\u6210\u4e00\u500b\u7d19\u706b\u934b\uff5cTBTH \u6821\u5712\u62fe\u5149 EP01",
       "published_at": "2026-11-26T14:00:14Z",
-      "total_views": 106,
+      "total_views": 107,
       "likes": 2,
       "comments": 0,
       "duration_sec": 420,
@@ -680,7 +682,7 @@
       "video_id": "RIvvK2cbFLw",
       "title": "\u300c\u6211\u4ee5\u524d\u8b80\u5481\u591a\u66f8\uff0c\u7a76\u7adf\u4fc2\u70ba\u54a9\uff1f\u300d\u6210\u70ba\u5168\u8077\u5abd\u5abd\u5f8c\uff0c\u4f62\u6709\u5187\u5f8c\u6094\uff1f\uff5c\u8a31\u980c\u6b23 Sharon Hui\uff08\u4e0b\uff09\uff5cTBTH \u540c\u73ed\u540c\u5b78 S9 EP12",
       "published_at": "2026-11-25T14:00:25Z",
-      "total_views": 376,
+      "total_views": 377,
       "likes": 7,
       "comments": 0,
       "duration_sec": 1079,
@@ -769,7 +771,7 @@
         "1mo": 37.9,
         "lifetime": 37.3
       },
-      "last_24h_views": 2,
+      "last_24h_views": 0,
       "ad_views": 0
     },
     {
@@ -808,7 +810,7 @@
       "video_id": "OlXakOBF78k",
       "title": "\u5973\u5152\u624b\u8853\u6210\u529f\u5f8c\uff0c\u91ab\u751f\u4e00\u53e5\u8a71\u6539\u8b8a\u5497\u4f62\u6559\u5973\u5605\u8ad7\u6cd5\uff5c\u99f1\u5049\u90a6 Wilson Lok (\u4e0b\u96c6)\uff5cTBTH \u540c\u73ed\u540c\u5b78 S9 EP10",
       "published_at": "2026-11-18T23:00:13Z",
-      "total_views": 324,
+      "total_views": 325,
       "likes": 3,
       "comments": 0,
       "duration_sec": 852,
@@ -824,23 +826,23 @@
       "new_subscribers": 0,
       "views_1mo": 306,
       "views_3mo": null,
-      "views_lifetime": 314,
+      "views_lifetime": 316,
       "avd_over_time": {
         "24h": 50.1,
         "72h": 50.9,
         "1wk": 43.8,
         "2wk": 46.5,
         "1mo": 47.1,
-        "lifetime": 46.1
+        "lifetime": 45.8
       },
-      "last_24h_views": 0,
+      "last_24h_views": 2,
       "ad_views": 0
     },
     {
       "video_id": "7XZW4rrTiYA",
       "title": "\u7531\u5c4b\u90a8\u8fd4\u8056\u4fdd\u7f85\uff0c\u6700\u9060\u5605\u8ddd\u96e2\u539f\u4f86\u55ba\u8ab2\u5ba4\uff1f\uff5c\u99f1\u5049\u90a6 Wilson Lok (\u4e0a\u96c6)\uff5cTBTH \u540c\u73ed\u540c\u5b78 S9 EP9",
       "published_at": "2026-11-17T14:00:07Z",
-      "total_views": 826,
+      "total_views": 827,
       "likes": 11,
       "comments": 1,
       "duration_sec": 1303,
@@ -856,16 +858,16 @@
       "new_subscribers": 2,
       "views_1mo": 801,
       "views_3mo": null,
-      "views_lifetime": 817,
+      "views_lifetime": 821,
       "avd_over_time": {
         "24h": 22.4,
         "72h": 23.7,
         "1wk": 23.4,
         "2wk": 22.3,
         "1mo": 23.6,
-        "lifetime": 23.8
+        "lifetime": 23.9
       },
-      "last_24h_views": 0,
+      "last_24h_views": 4,
       "ad_views": 0
     },
     {
@@ -888,23 +890,23 @@
       "new_subscribers": 0,
       "views_1mo": 210,
       "views_3mo": null,
-      "views_lifetime": 220,
+      "views_lifetime": 221,
       "avd_over_time": {
         "24h": 32.7,
         "72h": 32.7,
         "1wk": 37.8,
         "2wk": 37.8,
         "1mo": 40.5,
-        "lifetime": 38.7
+        "lifetime": 38.6
       },
-      "last_24h_views": 0,
+      "last_24h_views": 1,
       "ad_views": 0
     },
     {
       "video_id": "ZpOQ8Fe84lY",
       "title": "\u540d\u6821\u6536\u751f\uff0c\u8001\u5e2b\u6709\u5187\u8a71\u4e8b\u6b0a\uff1f\uff5c\u65bd\u5bf6\u73ca\u8001\u5e2b (\u4e0b\u96c6)\uff5cTBTH \u540c\u73ed\u540c\u5b78 S9 EP8",
       "published_at": "2026-11-11T23:00:35Z",
-      "total_views": 752,
+      "total_views": 753,
       "likes": 14,
       "comments": 0,
       "duration_sec": 1159,
@@ -920,7 +922,7 @@
       "new_subscribers": 2,
       "views_1mo": 719,
       "views_3mo": null,
-      "views_lifetime": 749,
+      "views_lifetime": 750,
       "avd_over_time": {
         "24h": 39.0,
         "72h": 38.2,
@@ -929,14 +931,14 @@
         "1mo": 37.6,
         "lifetime": 37.1
       },
-      "last_24h_views": 0,
+      "last_24h_views": 1,
       "ad_views": 0
     },
     {
       "video_id": "NKeffc4yq-Y",
       "title": "\u642c\u6821\u820d\u4e0d\u70ba\u4eba\u77e5\u7684\u79d8\u5bc6\uff1a\u8001\u5e2b\u7adf\u7136\u55ba\u7f8e\u8853\u5ba4\u6253\u908a\u7210\uff1f\uff01\uff5c\u65bd\u5bf6\u73ca\u8001\u5e2b (\u4e0a\u96c6)\uff5cTBTH \u540c\u73ed\u540c\u5b78 S9 EP7",
       "published_at": "2026-11-10T14:00:15Z",
-      "total_views": 1107,
+      "total_views": 1108,
       "likes": 27,
       "comments": 2,
       "duration_sec": 1645,
@@ -952,14 +954,14 @@
       "new_subscribers": 6,
       "views_1mo": 1053,
       "views_3mo": null,
-      "views_lifetime": 1105,
+      "views_lifetime": 1107,
       "avd_over_time": {
         "24h": 28.7,
         "72h": 27.9,
         "1wk": 27.3,
         "2wk": 27.7,
         "1mo": 28.9,
-        "lifetime": 29.4
+        "lifetime": 29.3
       },
       "last_24h_views": 2,
       "ad_views": 0
@@ -1080,7 +1082,7 @@
       "new_subscribers": 0,
       "views_1mo": 488,
       "views_3mo": null,
-      "views_lifetime": 522,
+      "views_lifetime": 523,
       "avd_over_time": {
         "24h": 40.1,
         "72h": 40.2,
@@ -1089,14 +1091,14 @@
         "1mo": 39.2,
         "lifetime": 40.7
       },
-      "last_24h_views": 0,
+      "last_24h_views": 1,
       "ad_views": 0
     },
     {
       "video_id": "rsJO5UpiyO0",
       "title": "\u6703\u8003\u7adf\u7136\u7279\u767b\u8003\u5dee\u5572\uff1f\uff01\uff5c\u738b\u5a49\u7687 Belyndia Wang (\u4e0a\u96c6)\uff5cTBTH \u540c\u73ed\u540c\u5b78 S9 EP3",
       "published_at": "2026-10-27T14:00:06Z",
-      "total_views": 661,
+      "total_views": 662,
       "likes": 6,
       "comments": 0,
       "duration_sec": 1594,
@@ -1176,16 +1178,16 @@
       "new_subscribers": 0,
       "views_1mo": 300,
       "views_3mo": null,
-      "views_lifetime": 328,
+      "views_lifetime": 329,
       "avd_over_time": {
         "24h": 45.8,
         "72h": 45.2,
         "1wk": 43.6,
         "2wk": 41.7,
         "1mo": 40.8,
-        "lifetime": 40.1
+        "lifetime": 40.0
       },
-      "last_24h_views": 0,
+      "last_24h_views": 1,
       "ad_views": 0
     },
     {
@@ -1240,16 +1242,16 @@
       "new_subscribers": 5,
       "views_1mo": 672,
       "views_3mo": null,
-      "views_lifetime": 842,
+      "views_lifetime": 844,
       "avd_over_time": {
         "24h": 39.5,
         "72h": 38.7,
         "1wk": 37.6,
         "2wk": 39.0,
         "1mo": 39.5,
-        "lifetime": 38.0
+        "lifetime": 37.9
       },
-      "last_24h_views": 0,
+      "last_24h_views": 2,
       "ad_views": 0
     },
     {
@@ -1304,16 +1306,16 @@
       "new_subscribers": 0,
       "views_1mo": 408,
       "views_3mo": null,
-      "views_lifetime": 490,
+      "views_lifetime": 492,
       "avd_over_time": {
         "24h": 60.2,
         "72h": 53.9,
         "1wk": 56.3,
         "2wk": 57.9,
         "1mo": 56.8,
-        "lifetime": 53.2
+        "lifetime": 53.0
       },
-      "last_24h_views": 1,
+      "last_24h_views": 2,
       "ad_views": 0
     },
     {
@@ -1336,16 +1338,16 @@
       "new_subscribers": 0,
       "views_1mo": 352,
       "views_3mo": null,
-      "views_lifetime": 386,
+      "views_lifetime": 390,
       "avd_over_time": {
         "24h": 49.0,
         "72h": 45.0,
         "1wk": 44.3,
         "2wk": 47.3,
         "1mo": 48.1,
-        "lifetime": 47.8
+        "lifetime": 47.7
       },
-      "last_24h_views": 0,
+      "last_24h_views": 4,
       "ad_views": 0
     },
     {
@@ -1368,23 +1370,23 @@
       "new_subscribers": 3,
       "views_1mo": 313,
       "views_3mo": null,
-      "views_lifetime": 392,
+      "views_lifetime": 394,
       "avd_over_time": {
         "24h": 43.2,
         "72h": 42.7,
         "1wk": 42.3,
         "2wk": 42.8,
         "1mo": 41.6,
-        "lifetime": 40.2
+        "lifetime": 40.0
       },
-      "last_24h_views": 0,
+      "last_24h_views": 2,
       "ad_views": 0
     },
     {
       "video_id": "gCdca0IxiqY",
       "title": "\u4e00\u76f4\u505a\u300c\u4e56\u5b78\u751f\u300d\uff0c\u96e2\u958b\u719f\u6089\u4e16\u754c\u5f8c\u9ede\u6a23\u6435\u8fd4\u81ea\u5df1\uff1f\uff5c\u6d2a\u9e97\u7136 Jess Sy\uff08\u4e0a\u96c6\uff09\uff5cTBTH \u540c\u73ed\u540c\u5b78 S8 EP19",
       "published_at": "2026-10-13T14:00:10Z",
-      "total_views": 729,
+      "total_views": 730,
       "likes": 14,
       "comments": 0,
       "duration_sec": 1370,
@@ -1400,16 +1402,16 @@
       "new_subscribers": 1,
       "views_1mo": 592,
       "views_3mo": null,
-      "views_lifetime": 725,
+      "views_lifetime": 727,
       "avd_over_time": {
         "24h": 34.5,
         "72h": 34.4,
         "1wk": 33.3,
         "2wk": 33.0,
         "1mo": 32.5,
-        "lifetime": 33.3
+        "lifetime": 33.2
       },
-      "last_24h_views": 1,
+      "last_24h_views": 2,
       "ad_views": 0
     },
     {
@@ -1480,7 +1482,7 @@
       "video_id": "UhORwsiKUZo",
       "title": "\u52aa\u529b\u771f\u4fc2\u53ef\u4ee5\u6539\u8b8a\u4e00\u5207\uff1f\u4eba\u6709\u5187\u300c\u539f\u5ee0\u8a2d\u5b9a\u300d\uff1f\uff5c\u9127\u627f\u6771 Leo Tang\uff08\u4e0b\u96c6\uff09\uff5cTBTH \u540c\u73ed\u540c\u5b78 S8 EP18",
       "published_at": "2026-10-07T23:00:32Z",
-      "total_views": 260,
+      "total_views": 261,
       "likes": 1,
       "comments": 0,
       "duration_sec": 662,
@@ -1537,7 +1539,7 @@
         "1mo": 25.1,
         "lifetime": 25.7
       },
-      "last_24h_views": 3,
+      "last_24h_views": 0,
       "ad_views": 0
     },
     {
@@ -1559,7 +1561,7 @@
       "avg_view_time_sec": 54.5,
       "new_subscribers": 0,
       "views_1mo": 15,
-      "views_3mo": null,
+      "views_3mo": 16,
       "views_lifetime": 16,
       "avd_over_time": {
         "24h": 54.3,
@@ -1567,6 +1569,7 @@
         "1wk": 42.4,
         "2wk": 44.0,
         "1mo": 44.0,
+        "3mo": 46.6,
         "lifetime": 46.6
       },
       "last_24h_views": 0,
@@ -1609,7 +1612,7 @@
       "video_id": "vQHwOc1uCOQ",
       "title": "\u7531Cold Call\u5230\u5c07\u6d77\u5916IP\u5e36\u5165\u9999\u6e2f\uff0c\u4ed6\u5982\u4f55\u628a\u8208\u8da3\u8b8a\u6210\u751f\u610f\uff1f\uff5cRyan \u674e\u5176\ud85d\ude57\uff08\u4e0a\u96c6\uff09\uff5cTBTH S8 EP15",
       "published_at": "2026-09-29T14:00:06Z",
-      "total_views": 319,
+      "total_views": 321,
       "likes": 6,
       "comments": 0,
       "duration_sec": 1263,
@@ -1790,7 +1793,7 @@
       "new_subscribers": 2,
       "views_1mo": 737,
       "views_3mo": 910,
-      "views_lifetime": 921,
+      "views_lifetime": 924,
       "avd_over_time": {
         "24h": 36.0,
         "72h": 37.3,
@@ -1798,16 +1801,16 @@
         "2wk": 35.7,
         "1mo": 36.5,
         "3mo": 36.8,
-        "lifetime": 36.8
+        "lifetime": 36.7
       },
-      "last_24h_views": 1,
+      "last_24h_views": 3,
       "ad_views": 0
     },
     {
       "video_id": "No501RqjaFI",
       "title": "\u5e7e\u6b21\u96e2\u958b\uff0c\u53c8\u5e7e\u6b21\u56de\u4f86\uff1a\u9ad8\u60e0\u5145\u9ede\u89e3\u7e3d\u4fc2\u8fd4\u5230\u8056\u4fdd\u7f85\uff1f\uff5c\u9ad8\u60e0\u5145 Geoffrey Ko (\u4e0a\u96c6)\uff5cTBTH \u540c\u73ed\u540c\u5b78 S8 EP11",
       "published_at": "2026-09-15T14:00:06Z",
-      "total_views": 1459,
+      "total_views": 1460,
       "likes": 34,
       "comments": 6,
       "duration_sec": 1408,
@@ -1823,7 +1826,7 @@
       "new_subscribers": 10,
       "views_1mo": 1240,
       "views_3mo": 1418,
-      "views_lifetime": 1455,
+      "views_lifetime": 1458,
       "avd_over_time": {
         "24h": 30.9,
         "72h": 29.3,
@@ -1831,9 +1834,9 @@
         "2wk": 27.2,
         "1mo": 26.9,
         "3mo": 28.4,
-        "lifetime": 28.3
+        "lifetime": 28.2
       },
-      "last_24h_views": 2,
+      "last_24h_views": 3,
       "ad_views": 0
     },
     {
@@ -1889,7 +1892,7 @@
       "new_subscribers": 0,
       "views_1mo": 141,
       "views_3mo": 173,
-      "views_lifetime": 174,
+      "views_lifetime": 175,
       "avd_over_time": {
         "24h": 33.9,
         "72h": 37.3,
@@ -1897,9 +1900,9 @@
         "2wk": 33.8,
         "1mo": 35.0,
         "3mo": 37.6,
-        "lifetime": 37.7
+        "lifetime": 37.5
       },
-      "last_24h_views": 0,
+      "last_24h_views": 1,
       "ad_views": 0
     },
     {
@@ -2021,7 +2024,7 @@
       "new_subscribers": 3,
       "views_1mo": 368,
       "views_3mo": 424,
-      "views_lifetime": 443,
+      "views_lifetime": 444,
       "avd_over_time": {
         "24h": 32.7,
         "72h": 31.3,
@@ -2029,16 +2032,16 @@
         "2wk": 32.6,
         "1mo": 33.8,
         "3mo": 35.4,
-        "lifetime": 35.6
+        "lifetime": 35.5
       },
-      "last_24h_views": 0,
+      "last_24h_views": 1,
       "ad_views": 0
     },
     {
       "video_id": "e_ZDyEaXWAY",
       "title": "SPCC Prefect\u80cc\u5f8c\uff0c\u539f\u4f86\u4fc2\u300aYes!\u300b\u5361\u72c2\u8ff7\uff1f\uff5cErica (\u4e0a\u96c6)\uff5cTBTH \u540c\u73ed\u540c\u5b78 S8 EP5",
       "published_at": "2026-08-25T14:00:06Z",
-      "total_views": 683,
+      "total_views": 686,
       "likes": 15,
       "comments": 1,
       "duration_sec": 1272,
@@ -2054,7 +2057,7 @@
       "new_subscribers": 2,
       "views_1mo": 517,
       "views_3mo": 623,
-      "views_lifetime": 681,
+      "views_lifetime": 682,
       "avd_over_time": {
         "24h": 32.1,
         "72h": 30.9,
@@ -2062,9 +2065,9 @@
         "2wk": 26.4,
         "1mo": 27.3,
         "3mo": 27.4,
-        "lifetime": 27.5
+        "lifetime": 27.4
       },
-      "last_24h_views": 2,
+      "last_24h_views": 1,
       "ad_views": 0
     },
     {
@@ -2097,7 +2100,7 @@
         "3mo": 35.5,
         "lifetime": 35.5
       },
-      "last_24h_views": 1,
+      "last_24h_views": 0,
       "ad_views": 0
     },
     {
@@ -2170,7 +2173,7 @@
       "video_id": "miYzqCvSreg",
       "title": "\u524d\u8056\u4fdd\u7f85\u7537\u5973\u4e2d\u5b78\u9644\u5c6c\u5c0f\u5b78\u6821\u9577\u8ac7\u6536\u751f\u3001DSS\u6539\u9769\u8207\u6559\u80b2\u7406\u5ff5\uff5c\u674e\u7aef\u5100\u6821\u9577 \uff08\u4e0b\u96c6\uff09 | TBTH S8 EP2",
       "published_at": "2026-08-12T23:00:04Z",
-      "total_views": 2874,
+      "total_views": 2882,
       "likes": 29,
       "comments": 0,
       "duration_sec": 1395,
@@ -2186,7 +2189,7 @@
       "new_subscribers": 4,
       "views_1mo": 700,
       "views_3mo": 1596,
-      "views_lifetime": 2855,
+      "views_lifetime": 2868,
       "avd_over_time": {
         "24h": 34.2,
         "72h": 33.0,
@@ -2194,16 +2197,16 @@
         "2wk": 30.6,
         "1mo": 31.1,
         "3mo": 27.9,
-        "lifetime": 26.7
+        "lifetime": 26.6
       },
-      "last_24h_views": 6,
+      "last_24h_views": 13,
       "ad_views": 0
     },
     {
       "video_id": "h5hQvUmvriU",
       "title": "\u76f4\u8cc7\u5f8c\u771f\u7684\u8b8a\u4e86\u55ce\uff1f\uff5c\u674e\u7aef\u5100\u6821\u9577\u89aa\u8ac7\u8056\u4fdd\u7f85\u6539\u9769\u771f\u76f8\uff5cTBTH \u540c\u73ed\u540c\u5b78 S8 EP1",
       "published_at": "2026-08-11T14:00:06Z",
-      "total_views": 1744,
+      "total_views": 1745,
       "likes": 23,
       "comments": 1,
       "duration_sec": 1714,
@@ -2219,7 +2222,7 @@
       "new_subscribers": 3,
       "views_1mo": 922,
       "views_3mo": 1310,
-      "views_lifetime": 1741,
+      "views_lifetime": 1744,
       "avd_over_time": {
         "24h": 28.8,
         "72h": 27.6,
@@ -2236,7 +2239,7 @@
       "video_id": "sqLoLrcsxn8",
       "title": "\u6210\u7e3e\uff0c\u53ef\u4ee5\u6c7a\u5b9a\u4e00\u500b\u4eba\u7684\u4eba\u751f\u55ce\uff1f\uff5c\u5f6d\u7693\u6615 Clement Pang\uff08\u4e0b\u96c6\uff09\uff5cTBTH \u540c\u73ed\u540c\u5b78 S7 EP20",
       "published_at": "2026-08-05T23:00:16Z",
-      "total_views": 257,
+      "total_views": 259,
       "likes": 9,
       "comments": 1,
       "duration_sec": 1044,
@@ -2269,7 +2272,7 @@
       "video_id": "zX4eR5alkTU",
       "title": "\u4eba\u4eba\u60f3\u6211\u505a\u91ab\u751f\uff0c\u6211\u504f\u504f\u63c0\u5497\u77fd\u8c37\uff5c\u5f6d\u7693\u6615 Clement Pang\uff08\u4e0a\u96c6\uff09\uff5cTBTH \u540c\u73ed\u540c\u5b78 S7 EP19",
       "published_at": "2026-08-04T14:00:06Z",
-      "total_views": 316,
+      "total_views": 322,
       "likes": 9,
       "comments": 1,
       "duration_sec": 1290,
@@ -2285,7 +2288,7 @@
       "new_subscribers": 1,
       "views_1mo": 218,
       "views_3mo": 295,
-      "views_lifetime": 313,
+      "views_lifetime": 314,
       "avd_over_time": {
         "24h": 36.7,
         "72h": 32.8,
@@ -2293,16 +2296,16 @@
         "2wk": 32.7,
         "1mo": 32.3,
         "3mo": 33.7,
-        "lifetime": 33.5
+        "lifetime": 33.4
       },
-      "last_24h_views": 0,
+      "last_24h_views": 1,
       "ad_views": 0
     },
     {
       "video_id": "KPSTUF_0DW0",
       "title": "Season 8 \u9810\u544a\uff1a\u6211\u5011\uff0c\u9ede\u89e3\u6703\u6210\u70ba\u4eca\u65e5\u5605\u81ea\u5df1\uff1f\uff5c\u540c\u73ed\u540c\u5b78",
       "published_at": "2026-08-02T00:00:03Z",
-      "total_views": 219,
+      "total_views": 220,
       "likes": 10,
       "comments": 0,
       "duration_sec": 79,
@@ -3275,7 +3278,7 @@
       "new_subscribers": 4,
       "views_1mo": 354,
       "views_3mo": 438,
-      "views_lifetime": 553,
+      "views_lifetime": 554,
       "avd_over_time": {
         "24h": 41.0,
         "72h": 40.7,
@@ -3283,9 +3286,9 @@
         "2wk": 40.4,
         "1mo": 39.6,
         "3mo": 40.5,
-        "lifetime": 40.8
+        "lifetime": 40.7
       },
-      "last_24h_views": 0,
+      "last_24h_views": 1,
       "ad_views": 0
     },
     {
@@ -3374,7 +3377,7 @@
       "new_subscribers": 2,
       "views_1mo": 192,
       "views_3mo": 238,
-      "views_lifetime": 2475,
+      "views_lifetime": 2477,
       "avd_over_time": {
         "24h": 73.2,
         "72h": 74.1,
@@ -3384,7 +3387,7 @@
         "3mo": 70.9,
         "lifetime": 74.7
       },
-      "last_24h_views": 0,
+      "last_24h_views": 2,
       "ad_views": 2124
     },
     {
@@ -3473,7 +3476,7 @@
       "new_subscribers": 1,
       "views_1mo": 188,
       "views_3mo": 219,
-      "views_lifetime": 304,
+      "views_lifetime": 305,
       "avd_over_time": {
         "24h": 33.6,
         "72h": 33.1,
@@ -3481,9 +3484,9 @@
         "2wk": 31.8,
         "1mo": 31.8,
         "3mo": 30.9,
-        "lifetime": 32.0
+        "lifetime": 32.2
       },
-      "last_24h_views": 0,
+      "last_24h_views": 1,
       "ad_views": 0
     },
     {
@@ -3622,7 +3625,7 @@
       "video_id": "YwH1dgAe_S4",
       "title": "\u5b89\u79c0\u9053\u9996\u6230\u670b\u53cb\u806f\u968a | \u5be6\u6cc1\u8db3\u7403 | 2024 9\u670815\u65e5",
       "published_at": "2026-05-25T22:00:22Z",
-      "total_views": 78,
+      "total_views": 79,
       "likes": 2,
       "comments": 0,
       "duration_sec": 2849,
@@ -3681,7 +3684,7 @@
         "3mo": 62.3,
         "lifetime": 60.9
       },
-      "last_24h_views": 1,
+      "last_24h_views": 0,
       "ad_views": 0
     },
     {
@@ -3820,7 +3823,7 @@
       "video_id": "OpPX3in1fcY",
       "title": "\u78ba\u8a3aADHD\u5f8c\u5b78\u6703\u99d5\u99ad\u300c\u96d9\u5203\u528d\u300d\uff0c\u767c\u6398\u975e\u4e3b\u6d41\u6f5b\u80fd\uff5cMichael | TBTH S6 EP6",
       "published_at": "2026-04-29T23:00:22Z",
-      "total_views": 364,
+      "total_views": 366,
       "likes": 11,
       "comments": 1,
       "duration_sec": 958,
@@ -3853,7 +3856,7 @@
       "video_id": "VjDqJJkdn3k",
       "title": "SPCCAC\u8056\u4fdd\u7f85\u7537\u5973\u4e2d\u5b78\u6821\u53cb\u5408\u5531\u5718 45\u9031\u5e74\u97f3\u6a02\u6703 | \u6642\u4ee3\u96d6\u8b8a \u60c5\u61f7\u4e0d\u8b8a S6 EP5",
       "published_at": "2026-04-21T23:00:28Z",
-      "total_views": 1078,
+      "total_views": 1079,
       "likes": 15,
       "comments": 0,
       "duration_sec": 476,
@@ -3869,7 +3872,7 @@
       "new_subscribers": 5,
       "views_1mo": 817,
       "views_3mo": 892,
-      "views_lifetime": 1072,
+      "views_lifetime": 1074,
       "avd_over_time": {
         "24h": 33.0,
         "72h": 31.2,
@@ -3877,9 +3880,9 @@
         "2wk": 31.1,
         "1mo": 30.7,
         "3mo": 30.5,
-        "lifetime": 28.1
+        "lifetime": 28.0
       },
-      "last_24h_views": 1,
+      "last_24h_views": 2,
       "ad_views": 0
     },
     {
@@ -3919,7 +3922,7 @@
       "video_id": "JFrZVm1r234",
       "title": "\u5bb6\u9577\u6700\u96e3\u5b78\u8b58\u5605\u4e00\u8ab2\uff1a\u5e7e\u6642\u61c9\u8a72\u653e\u624b\uff1f\uff5c\u6881\u9e97\u7f8e Lucilla Leung\uff08\u4e0b\u96c6\uff09\uff5cTBTH \u540c\u73ed\u540c\u5b78 S6 EP4",
       "published_at": "2026-04-16T14:00:06Z",
-      "total_views": 3788,
+      "total_views": 3798,
       "likes": 57,
       "comments": 5,
       "duration_sec": 982,
@@ -3935,7 +3938,7 @@
       "new_subscribers": 18,
       "views_1mo": 2164,
       "views_3mo": 2329,
-      "views_lifetime": 3752,
+      "views_lifetime": 3768,
       "avd_over_time": {
         "24h": 34.5,
         "72h": 29.2,
@@ -3945,14 +3948,14 @@
         "3mo": 27.6,
         "lifetime": 28.9
       },
-      "last_24h_views": 17,
+      "last_24h_views": 16,
       "ad_views": 0
     },
     {
       "video_id": "UsGRKQjDPWs",
       "title": "SPCC \u6536\u751f\u6709\u5e7e\u5927\u58d3\u529b\uff1f\u524d\u6821\u9577\u6700\u5fc3\u75db\u7684\u4e00\u4ef6\u4e8b\uff5c\u6881\u9e97\u7f8e Lucilla Leung\uff08\u4e0a\u96c6\uff09\uff5cTBTH \u540c\u73ed\u540c\u5b78 S6 EP3",
       "published_at": "2026-04-15T14:00:06Z",
-      "total_views": 6047,
+      "total_views": 6056,
       "likes": 92,
       "comments": 14,
       "duration_sec": 1030,
@@ -3968,7 +3971,7 @@
       "new_subscribers": 37,
       "views_1mo": 3171,
       "views_3mo": 3521,
-      "views_lifetime": 6016,
+      "views_lifetime": 6027,
       "avd_over_time": {
         "24h": 27.1,
         "72h": 26.1,
@@ -3978,7 +3981,7 @@
         "3mo": 23.8,
         "lifetime": 25.3
       },
-      "last_24h_views": 6,
+      "last_24h_views": 11,
       "ad_views": 0
     },
     {
@@ -4051,7 +4054,7 @@
       "video_id": "zGWouUvd1H0",
       "title": "\u8056\u4fdd\u7f85\u7684\u6559\u80b2\u7406\u5ff5\u8207\u50b3\u627f | \u6881\u9e97\u7f8e \u9996\u64ad\u9810\u544a",
       "published_at": "2026-04-06T17:26:12Z",
-      "total_views": 911,
+      "total_views": 912,
       "likes": 9,
       "comments": 1,
       "duration_sec": 41,
@@ -4067,7 +4070,7 @@
       "new_subscribers": 0,
       "views_1mo": 535,
       "views_3mo": 575,
-      "views_lifetime": 907,
+      "views_lifetime": 908,
       "avd_over_time": {
         "24h": 61.7,
         "72h": 69.9,
@@ -4075,7 +4078,7 @@
         "2wk": 74.5,
         "1mo": 74.3,
         "3mo": 74.1,
-        "lifetime": 64.7
+        "lifetime": 64.6
       },
       "last_24h_views": 1,
       "ad_views": 0
@@ -4216,7 +4219,7 @@
       "video_id": "0Jt4W37xBGM",
       "title": "\u5b78\u751f\u58d3\u529b\u7206\u7172 \u904e\u4f86\u4eba\u6210\u70ba\u9996\u4efbSPCC\u793e\u5de5 \u652f\u63f4\u9762\u5c0d\u60c5\u7dd2\u6d77\u562f\u7684\u5e2b\u5f1f\u59b9\u5011 | \u9ec3\u57f9\u9f8d Pui Lung Wong | TBTH S6 EP1",
       "published_at": "2026-03-25T22:00:01Z",
-      "total_views": 1063,
+      "total_views": 1064,
       "likes": 10,
       "comments": 7,
       "duration_sec": 808,
@@ -4232,7 +4235,7 @@
       "new_subscribers": 3,
       "views_1mo": 724,
       "views_3mo": 795,
-      "views_lifetime": 1059,
+      "views_lifetime": 1062,
       "avd_over_time": {
         "24h": 16.3,
         "72h": 13.4,
@@ -4242,7 +4245,7 @@
         "3mo": 17.5,
         "lifetime": 20.1
       },
-      "last_24h_views": 2,
+      "last_24h_views": 3,
       "ad_views": 0
     },
     {
@@ -4298,7 +4301,7 @@
       "new_subscribers": 0,
       "views_1mo": 139,
       "views_3mo": 175,
-      "views_lifetime": 213,
+      "views_lifetime": 214,
       "avd_over_time": {
         "24h": 21.5,
         "72h": 21.1,
@@ -4306,9 +4309,9 @@
         "2wk": 19.8,
         "1mo": 22.0,
         "3mo": 23.2,
-        "lifetime": 24.4
+        "lifetime": 24.3
       },
-      "last_24h_views": 0,
+      "last_24h_views": 1,
       "ad_views": 0
     },
     {
@@ -4374,7 +4377,7 @@
         "3mo": 135.9,
         "lifetime": 128.1
       },
-      "last_24h_views": 1,
+      "last_24h_views": 0,
       "ad_views": 0
     },
     {
@@ -4447,7 +4450,7 @@
       "video_id": "igX9sWQNIl0",
       "title": "\u70ba\u97f3\u6a02\u540d\u6821\u5f15\u5165\u6e38\u6cf3\u8a13\u7df4 \u6210\u7acb\u793e\u5340\u9ad4\u80b2\u6703\u8cc7\u52a9\u57fa\u5c64 \uff5c \u8881\u555f\u667a Xavier Yuen \uff08\u4e0a\u96c6\uff09| TBTH S5 EP9",
       "published_at": "2026-03-05T14:00:06Z",
-      "total_views": 1075,
+      "total_views": 1076,
       "likes": 37,
       "comments": 4,
       "duration_sec": 1546,
@@ -4463,7 +4466,7 @@
       "new_subscribers": 3,
       "views_1mo": 717,
       "views_3mo": 867,
-      "views_lifetime": 1073,
+      "views_lifetime": 1074,
       "avd_over_time": {
         "24h": 23.2,
         "72h": 21.4,
@@ -4595,7 +4598,7 @@
       "new_subscribers": 0,
       "views_1mo": 131,
       "views_3mo": 195,
-      "views_lifetime": 240,
+      "views_lifetime": 241,
       "avd_over_time": {
         "24h": 36.5,
         "72h": 33.5,
@@ -4603,9 +4606,9 @@
         "2wk": 27.8,
         "1mo": 29.0,
         "3mo": 30.4,
-        "lifetime": 33.2
+        "lifetime": 33.1
       },
-      "last_24h_views": 0,
+      "last_24h_views": 1,
       "ad_views": 0
     },
     {
@@ -4628,7 +4631,7 @@
       "new_subscribers": 0,
       "views_1mo": 199,
       "views_3mo": 277,
-      "views_lifetime": 337,
+      "views_lifetime": 338,
       "avd_over_time": {
         "24h": 25.0,
         "72h": 25.0,
@@ -4636,9 +4639,9 @@
         "2wk": 20.3,
         "1mo": 21.9,
         "3mo": 22.6,
-        "lifetime": 25.0
+        "lifetime": 25.1
       },
-      "last_24h_views": 0,
+      "last_24h_views": 1,
       "ad_views": 0
     },
     {
@@ -4760,7 +4763,7 @@
       "new_subscribers": 0,
       "views_1mo": 172,
       "views_3mo": 206,
-      "views_lifetime": 244,
+      "views_lifetime": 245,
       "avd_over_time": {
         "24h": 21.6,
         "72h": 20.6,
@@ -4768,9 +4771,9 @@
         "2wk": 19.1,
         "1mo": 18.7,
         "3mo": 18.8,
-        "lifetime": 23.0
+        "lifetime": 23.1
       },
-      "last_24h_views": 0,
+      "last_24h_views": 1,
       "ad_views": 0
     },
     {
@@ -4859,7 +4862,7 @@
       "new_subscribers": 1,
       "views_1mo": 307,
       "views_3mo": 460,
-      "views_lifetime": 909,
+      "views_lifetime": 910,
       "avd_over_time": {
         "24h": 25.9,
         "72h": 25.6,
@@ -4869,7 +4872,7 @@
         "3mo": 20.5,
         "lifetime": 23.5
       },
-      "last_24h_views": 0,
+      "last_24h_views": 1,
       "ad_views": 0
     },
     {
@@ -5057,7 +5060,7 @@
       "new_subscribers": 0,
       "views_1mo": 109,
       "views_3mo": 181,
-      "views_lifetime": 301,
+      "views_lifetime": 302,
       "avd_over_time": {
         "24h": 25.0,
         "72h": 25.3,
@@ -5065,9 +5068,9 @@
         "2wk": 27.9,
         "1mo": 30.2,
         "3mo": 30.1,
-        "lifetime": 33.5
+        "lifetime": 33.4
       },
-      "last_24h_views": 0,
+      "last_24h_views": 1,
       "ad_views": 0
     },
     {
@@ -5321,7 +5324,7 @@
       "new_subscribers": 0,
       "views_1mo": 124,
       "views_3mo": 149,
-      "views_lifetime": 237,
+      "views_lifetime": 238,
       "avd_over_time": {
         "24h": 13.3,
         "72h": 12.8,
@@ -5329,9 +5332,9 @@
         "2wk": 15.8,
         "1mo": 17.5,
         "3mo": 19.4,
-        "lifetime": 27.5
+        "lifetime": 27.4
       },
-      "last_24h_views": 0,
+      "last_24h_views": 1,
       "ad_views": 0
     },
     {
@@ -6365,7 +6368,7 @@
       "likes": 2,
       "comments": 0,
       "duration_sec": 4236,
-      "thumbnail": "https://i9.ytimg.com/vi/C_Ben7R7jSs/mqdefault.jpg?sqp=CKTo0tkG&rs=AOn4CLBz9t0HhjEylD8sMv8m9qdUWDP5KA",
+      "thumbnail": "https://i9.ytimg.com/vi/C_Ben7R7jSs/mqdefault.jpg?sqp=CNCN2NkG&rs=AOn4CLA1_cgknpmdO52ocD_X_ogVdq6ntw",
       "privacy_status": "private",
       "is_short": true,
       "views_24h": 73,
@@ -7169,7 +7172,7 @@
       "new_subscribers": 13,
       "views_1mo": 3222,
       "views_3mo": 3351,
-      "views_lifetime": 3472,
+      "views_lifetime": 3473,
       "avd_over_time": {
         "24h": 14.6,
         "72h": 11.0,
@@ -7179,7 +7182,7 @@
         "3mo": 3.8,
         "lifetime": 4.7
       },
-      "last_24h_views": 0,
+      "last_24h_views": 1,
       "ad_views": 2791
     },
     {
@@ -7235,7 +7238,7 @@
       "new_subscribers": 5,
       "views_1mo": 411,
       "views_3mo": 457,
-      "views_lifetime": 754,
+      "views_lifetime": 755,
       "avd_over_time": {
         "24h": 14.0,
         "72h": 13.4,
@@ -7243,9 +7246,9 @@
         "2wk": 12.4,
         "1mo": 13.7,
         "3mo": 13.8,
-        "lifetime": 17.1
+        "lifetime": 17.2
       },
-      "last_24h_views": 0,
+      "last_24h_views": 1,
       "ad_views": 0
     },
     {
@@ -7268,7 +7271,7 @@
       "new_subscribers": 1,
       "views_1mo": 1849,
       "views_3mo": 6132,
-      "views_lifetime": 6166,
+      "views_lifetime": 6168,
       "avd_over_time": {
         "24h": 69.3,
         "72h": 69.2,
@@ -7278,7 +7281,7 @@
         "3mo": 65.8,
         "lifetime": 65.7
       },
-      "last_24h_views": 0,
+      "last_24h_views": 2,
       "ad_views": 5763
     },
     {
@@ -8192,7 +8195,7 @@
       "new_subscribers": 1,
       "views_1mo": 169,
       "views_3mo": 201,
-      "views_lifetime": 776,
+      "views_lifetime": 777,
       "avd_over_time": {
         "24h": 23.1,
         "72h": 19.5,
@@ -8202,7 +8205,7 @@
         "3mo": 19.1,
         "lifetime": 23.0
       },
-      "last_24h_views": 0,
+      "last_24h_views": 1,
       "ad_views": 39
     },
     {
@@ -8258,7 +8261,7 @@
       "new_subscribers": 0,
       "views_1mo": 111,
       "views_3mo": 127,
-      "views_lifetime": 336,
+      "views_lifetime": 337,
       "avd_over_time": {
         "24h": 13.0,
         "72h": 14.0,
@@ -8268,7 +8271,7 @@
         "3mo": 16.4,
         "lifetime": 23.5
       },
-      "last_24h_views": 0,
+      "last_24h_views": 1,
       "ad_views": 0
     },
     {
@@ -8357,7 +8360,7 @@
       "new_subscribers": 0,
       "views_1mo": 99,
       "views_3mo": 127,
-      "views_lifetime": 303,
+      "views_lifetime": 304,
       "avd_over_time": {
         "24h": 100.1,
         "72h": 100.1,
@@ -8365,9 +8368,9 @@
         "2wk": 31.6,
         "1mo": 27.4,
         "3mo": 26.6,
-        "lifetime": 31.4
+        "lifetime": 31.6
       },
-      "last_24h_views": 0,
+      "last_24h_views": 1,
       "ad_views": 0
     },
     {
@@ -8400,7 +8403,7 @@
         "3mo": 27.7,
         "lifetime": 31.0
       },
-      "last_24h_views": 1,
+      "last_24h_views": 0,
       "ad_views": 0
     },
     {
@@ -8704,7 +8707,7 @@
       "video_id": "bMXkL4GIVnY",
       "title": "\u7121\u8ad6\u8b80\u66f8\u6216\u8ab2\u5916\u6d3b\u52d5\u90fd\u7279\u5225\u51fa\u773e | \u674e\u96ea\u76c8 Jennifer Lee | TBTH S1 Ep1",
       "published_at": "2025-04-30T22:05:06Z",
-      "total_views": 683,
+      "total_views": 688,
       "likes": 18,
       "comments": 0,
       "duration_sec": 878,
@@ -8720,7 +8723,7 @@
       "new_subscribers": 1,
       "views_1mo": 205,
       "views_3mo": 254,
-      "views_lifetime": 677,
+      "views_lifetime": 682,
       "avd_over_time": {
         "24h": 28.0,
         "72h": 22.5,
@@ -8728,9 +8731,9 @@
         "2wk": 20.3,
         "1mo": 22.5,
         "3mo": 22.9,
-        "lifetime": 25.6
+        "lifetime": 25.4
       },
-      "last_24h_views": 0,
+      "last_24h_views": 5,
       "ad_views": 0
     },
     {
@@ -8763,7 +8766,7 @@
         "3mo": 106.9,
         "lifetime": 103.7
       },
-      "last_24h_views": 1,
+      "last_24h_views": 0,
       "ad_views": 0
     },
     {
@@ -8819,7 +8822,7 @@
       "new_subscribers": 3,
       "views_1mo": 2053,
       "views_3mo": 2367,
-      "views_lifetime": 2368,
+      "views_lifetime": 2369,
       "avd_over_time": {
         "24h": 67.6,
         "72h": 61.5,
@@ -8951,7 +8954,7 @@
       "new_subscribers": 0,
       "views_1mo": 114,
       "views_3mo": 152,
-      "views_lifetime": 1853,
+      "views_lifetime": 1854,
       "avd_over_time": {
         "24h": 40.1,
         "72h": 40.1,
@@ -8961,16 +8964,11 @@
         "3mo": 24.9,
         "lifetime": 7.8
       },
-      "last_24h_views": 0,
+      "last_24h_views": 1,
       "ad_views": 1464
     }
   ],
   "daily_watch_hours": [
-    {
-      "date": "2025-12-30",
-      "watch_hours": 0.9,
-      "views": 82
-    },
     {
       "date": "2025-12-31",
       "watch_hours": 0.57,
@@ -10780,15 +10778,20 @@
       "date": "2026-12-27",
       "watch_hours": 1.13,
       "views": 86
+    },
+    {
+      "date": "2026-12-28",
+      "watch_hours": 4.0,
+      "views": 157
     }
   ],
   "channel_summary": {
-    "subscribers": 4446,
+    "subscribers": 4447,
     "subs_30d_change": 48,
-    "subs_prev_30d_change": 60,
-    "unique_viewers_total": 184216,
-    "unique_viewers_30d": 9807,
-    "unique_viewers_prev_30d": 10925,
+    "subs_prev_30d_change": 61,
+    "unique_viewers_total": 184373,
+    "unique_viewers_30d": 9579,
+    "unique_viewers_prev_30d": 10947,
     "viewer_metric": "views"
   }
 }
